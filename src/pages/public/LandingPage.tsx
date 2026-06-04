@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthModal } from '../../components/shared/AuthModal';
-import { Button } from '../../components/shared/Button';
 import { useAuthStore } from '../../stores/authStore';
 import { ROUTES } from '../../config/routes';
 

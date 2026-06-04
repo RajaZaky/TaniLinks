@@ -28,7 +28,7 @@ export default function PendapatanPetani() {
     const fetchEarnings = async () => {
       setIsLoading(true);
       try {
-        const { data, error } = await supabase
+        const { data } = await supabase
           .from('order_items')
           .select(`
             subtotal,

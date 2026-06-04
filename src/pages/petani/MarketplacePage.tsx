@@ -20,7 +20,6 @@ type Commodity = { id: number; name: string; icon: string };
 function MarketplaceList() {
   const navigate = useNavigate();
   const { showToast } = useToast();
-  const addItem = useCartStore((s) => s.addItem);
   const [products, setProducts] = useState<ListProduct[]>([]);
   const [commodities, setCommodities] = useState<Commodity[]>([]);
   const [selectedCommodity, setSelectedCommodity] = useState<number | null>(null);
@@ -43,20 +42,7 @@ function MarketplaceList() {
       .finally(() => setIsLoading(false));
   }, [search, selectedCommodity]);
 
-  const handleAddToCart = (product: ListProduct, e: React.MouseEvent) => {
-    e.stopPropagation();
-    const commodity = product.commodities as unknown as { icon?: string } | null;
-    addItem({
-      productId: product.id,
-      name: product.name,
-      icon: commodity?.icon ?? '🌿',
-      price: product.price,
-      quantity: 1,
-      location: product.location ?? '',
-      freshness: product.freshness_score ?? 90,
-    });
-    showToast(`${product.name} ditambahkan ke keranjang`, 'success');
-  };
+
 
   const handleWishlist = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -171,7 +157,7 @@ function MarketplaceList() {
                   onClick={() => navigate(`/petani/marketplace/${p.id}`)}
                   style={{ background: 'var(--bg-card)', borderRadius: 'var(--radius)', overflow: 'hidden', border: '1px solid var(--border)', cursor: 'pointer', transition: 'all .15s ease' }}
                 >
-                  <div style={{ width: '100%', height: 110, background: 'var(--bg)', display: 'flex', alignItems: 'center', justifycontent: 'center', justifyContent: 'center', fontSize: 42, position: 'relative' }}>
+                  <div style={{ width: '100%', height: 110, background: 'var(--bg)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 42, position: 'relative' }}>
                     <div style={{ fontSize: 42 }}>{commodity?.icon ?? '🌿'}</div>
                     <span
                       onClick={handleWishlist}

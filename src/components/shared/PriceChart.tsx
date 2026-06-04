@@ -275,33 +275,7 @@ export function PriceChart({
     fillPath = `${linePath} L ${points[points.length - 1].x} ${svgHeight - paddingY} L ${points[0].x} ${svgHeight - paddingY} Z`;
   }
 
-  // Group provinces by Island category for beautiful tile layout
-  const islands = [
-    {
-      name: 'Sumatera',
-      items: provincesData.filter((p) =>
-        ['Aceh', 'Sumatera Utara', 'Sumatera Barat', 'Riau', 'Jambi', 'Sumatera Selatan', 'Bengkulu', 'Lampung', 'Kep. Bangka Belitung', 'Kep. Riau'].includes(p.name)
-      ),
-    },
-    {
-      name: 'Jawa & Bali',
-      items: provincesData.filter((p) =>
-        ['DKI Jakarta', 'Jawa Barat', 'Jawa Tengah', 'DI Yogyakarta', 'Jawa Timur', 'Banten', 'Bali'].includes(p.name)
-      ),
-    },
-    {
-      name: 'Kalimantan & Sulawesi',
-      items: provincesData.filter((p) =>
-        p.name.includes('Kalimantan') || p.name.includes('Sulawesi') || p.name === 'Gorontalo'
-      ),
-    },
-    {
-      name: 'Nusa Tenggara, Maluku & Papua',
-      items: provincesData.filter((p) =>
-        p.name.includes('Nusa Tenggara') || p.name.includes('Maluku') || p.name.includes('Papua')
-      ),
-    },
-  ];
+
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', height: '100%', width: '100%' }}>
@@ -495,8 +469,7 @@ export function PriceChart({
                     stroke="var(--primary)"
                     strokeWidth={hoveredPoint?.label === p.label ? 2.5 : 1.5}
                     style={{ cursor: 'pointer', transition: 'r 0.1s ease' }}
-                    onMouseEnter={(e) => {
-                      const rect = e.currentTarget.getBoundingClientRect();
+                    onMouseEnter={() => {
                       setHoveredPoint({
                         label: p.label,
                         price: p.price,

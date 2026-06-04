@@ -23,7 +23,7 @@ export default function PendapatanDriver() {
     const fetchEarnings = async () => {
       setIsLoading(true);
       try {
-        const { data, error } = await supabase
+        const { data } = await supabase
           .from('shipments')
           .select(`
             delivered_at,
