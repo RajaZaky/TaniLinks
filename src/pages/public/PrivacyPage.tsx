@@ -1,0 +1,1 @@
+export default function PrivacyPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Kebijakan Privasi</h1><p className="section-sub">Terakhir diperbarui: 20 Mei 2025</p><p>TaniLink berkomitmen melindungi data pribadi Anda.</p></div>; }

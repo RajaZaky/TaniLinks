@@ -1,0 +1,1 @@
+export default function ProductDetailPage() { return <div className="page-content"><div className="card"><div className="card-header"><h3>Detail Produk</h3></div><p style={{color:'var(--text-muted)'}}>Detail produk akan terintegrasi dengan data marketplace.</p></div></div>; }

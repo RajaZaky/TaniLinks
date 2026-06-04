@@ -1,0 +1,1 @@
+export default function StatusPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Status Layanan</h1><p className="section-sub"><span className="tag tag-green">✅ Semua sistem beroperasi</span></p></div>; }

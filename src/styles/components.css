@@ -1,0 +1,139 @@
+/* ===== TaniLink - Shared Components ===== */
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 16px; border-radius: var(--radius-sm);
+  font-weight: 600; font-size: 13px; cursor: pointer;
+  border: none; transition: var(--transition); font-family: var(--font);
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-dark); }
+
+.btn-outline { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
+.btn-outline:hover { background: var(--primary); color: #fff; }
+
+.btn-ghost { background: transparent; color: var(--text-muted); }
+.btn-ghost:hover { background: var(--border); color: var(--text); }
+
+.btn-sm { padding: 5px 12px; font-size: 12px; }
+.btn-lg { padding: 12px 24px; font-size: 14px; }
+.btn-danger { background: var(--danger); color: #fff; }
+
+/* Tags */
+.tag {
+  display: inline-block; padding: 3px 8px; border-radius: 14px;
+  font-size: 11px; font-weight: 600;
+}
+.tag-green { background: #d1fae5; color: #065f46; }
+.tag-red { background: #fee2e2; color: #991b1b; }
+.tag-yellow { background: #fef3c7; color: #92400e; }
+.tag-blue { background: #dbeafe; color: #1e40af; }
+
+/* Cards */
+.card {
+  background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border);
+  padding: 16px; transition: var(--transition);
+}
+.card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.card-header h3 { font-size: 14px; font-weight: 700; }
+.card-action { font-size: 12px; color: var(--primary); font-weight: 600; cursor: pointer; }
+.card-action:hover { text-decoration: underline; }
+
+/* Stat Cards */
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.stat-card {
+  background: var(--bg-card); border-radius: var(--radius); padding: 12px;
+  border: 1px solid var(--border); transition: var(--transition); cursor: pointer;
+}
+.stat-card:hover { box-shadow: var(--shadow); }
+.stat-card .stat-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.stat-card .stat-icon {
+  width: 32px; height: 32px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center; font-size: 15px;
+}
+.stat-card .stat-change { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 8px; }
+.stat-card .stat-change.up { background: #d1fae5; color: #065f46; }
+.stat-card .stat-change.down { background: #fee2e2; color: #991b1b; }
+.stat-card .stat-value { font-size: 22px; font-weight: 800; line-height: 1.2; }
+.stat-card .stat-label { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
+
+/* Chart Grid */
+.chart-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; margin-bottom: 16px; }
+.chart-container { width: 100%; height: 240px; position: relative; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; font-size: 12px; border-bottom: 1px solid var(--border); }
+th { font-size: 10px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .3px; }
+tr:hover td { background: var(--bg); }
+.price-up { color: var(--primary); font-weight: 600; }
+.price-down { color: var(--danger); font-weight: 600; }
+
+/* Alert List */
+.alert-list { display: flex; flex-direction: column; gap: 6px; }
+.alert-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px; border-radius: var(--radius-sm);
+  border-left: 3px solid; font-size: 12px;
+}
+.alert-item.danger { background: #fef2f2; border-color: var(--danger); }
+.alert-item.warning { background: #fffbeb; border-color: var(--secondary); }
+.alert-item.info { background: #eff6ff; border-color: var(--accent); }
+.alert-item .alert-icon { font-size: 14px; flex-shrink: 0; }
+.alert-item .alert-text { flex: 1; }
+.alert-item .alert-text strong { display: block; }
+.alert-item .alert-time { font-size: 10px; color: var(--text-muted); }
+
+/* Search */
+.search-box {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--bg); padding: 5px 10px; border-radius: var(--radius-sm);
+  border: 1px solid var(--border); width: 180px;
+}
+.search-box input {
+  border: none; background: transparent; outline: none;
+  font-size: 12px; width: 100%; font-family: var(--font);
+}
+
+/* Category Chips */
+.category-scroll {
+  display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 12px;
+  -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.category-scroll::-webkit-scrollbar { display: none; }
+.category-chip {
+  flex-shrink: 0; padding: 6px 14px; border-radius: 14px; border: 1px solid var(--border);
+  font-size: 12px; font-weight: 500; cursor: pointer; white-space: nowrap;
+  background: #fff; transition: all .15s ease; font-family: var(--font);
+}
+.category-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+.category-chip:active { transform: scale(.95); }
+
+/* Feature Cards */
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.feature-card {
+  padding: 20px; border-radius: var(--radius); border: 1px solid var(--border);
+  transition: var(--transition);
+}
+.feature-card:hover {
+  border-color: var(--primary); box-shadow: 0 4px 16px rgba(5,150,105,.08); transform: translateY(-2px);
+}
+.feature-icon {
+  width: 40px; height: 40px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; margin-bottom: 12px;
+}
+.feature-icon.green { background: #d1fae5; color: var(--primary); }
+.feature-icon.blue { background: #dbeafe; color: var(--accent); }
+.feature-icon.amber { background: #fef3c7; color: var(--secondary); }
+.feature-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+.feature-card p { color: var(--text-muted); font-size: 12px; line-height: 1.6; }
+
+/* Skeleton */
+.skeleton {
+  background: linear-gradient(90deg, var(--border) 25%, #f1f5f9 50%, var(--border) 75%);
+  background-size: 200% 100%; animation: shimmer 1.5s infinite; border-radius: 4px;
+}
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }

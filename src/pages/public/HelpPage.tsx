@@ -1,0 +1,1 @@
+export default function HelpPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Pusat Bantuan</h1><p className="section-sub">Panduan dan FAQ akan segera tersedia.</p></div>; }

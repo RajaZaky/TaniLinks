@@ -1,0 +1,1 @@
+export default function CareersPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Karir</h1><p className="section-sub">Lowongan pekerjaan akan segera tersedia.</p></div>; }

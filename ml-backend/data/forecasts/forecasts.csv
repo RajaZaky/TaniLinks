@@ -1,0 +1,409 @@
+province,commodity,forecast_date,horizon_months,predicted_price,model,generated_at
+Aceh,Bawang Merah,2026-06-04,1,34368.05,lightgbm,2026-06-04 23:06:12
+Aceh,Bawang Merah,2026-08-04,3,31616.31,lightgbm,2026-06-04 23:06:12
+Aceh,Bawang Merah,2026-11-04,6,21525.88,lightgbm,2026-06-04 23:06:12
+Aceh,Bawang Putih,2026-06-04,1,33043.43,lightgbm,2026-06-04 23:06:12
+Aceh,Bawang Putih,2026-08-04,3,35575.02,lightgbm,2026-06-04 23:06:12
+Aceh,Bawang Putih,2026-11-04,6,29827.86,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Merah,2026-06-04,1,37106.19,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Merah,2026-08-04,3,36553.3,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Merah,2026-11-04,6,36641.95,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Rawit,2026-06-04,1,22887.94,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Rawit,2026-08-04,3,25351.02,lightgbm,2026-06-04 23:06:12
+Aceh,Cabai Rawit,2026-11-04,6,46362.75,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Merah,2026-06-04,1,25828.63,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Merah,2026-08-04,3,23240.84,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Merah,2026-11-04,6,16856.61,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Putih,2026-06-04,1,28731.22,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Putih,2026-08-04,3,35912.84,lightgbm,2026-06-04 23:06:12
+Bali,Bawang Putih,2026-11-04,6,28968.04,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Merah,2026-06-04,1,57698.29,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Merah,2026-08-04,3,46818.68,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Merah,2026-11-04,6,25422.5,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Rawit,2026-06-04,1,37210.82,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Rawit,2026-08-04,3,32280.74,lightgbm,2026-06-04 23:06:12
+Bali,Cabai Rawit,2026-11-04,6,19027.7,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Merah,2026-06-04,1,26540.99,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Merah,2026-08-04,3,17177.31,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Merah,2026-11-04,6,14654.72,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Putih,2026-06-04,1,24486.66,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Putih,2026-08-04,3,31122.04,lightgbm,2026-06-04 23:06:12
+Banten,Bawang Putih,2026-11-04,6,25387.27,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Merah,2026-06-04,1,43884.91,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Merah,2026-08-04,3,42268.6,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Merah,2026-11-04,6,42170.01,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Rawit,2026-06-04,1,26297.07,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Rawit,2026-08-04,3,11912.4,lightgbm,2026-06-04 23:06:12
+Banten,Cabai Rawit,2026-11-04,6,13509.45,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Merah,2026-06-04,1,32862.89,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Merah,2026-08-04,3,30750.41,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Merah,2026-11-04,6,19741.35,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Putih,2026-06-04,1,26933.03,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Putih,2026-08-04,3,34378.83,lightgbm,2026-06-04 23:06:12
+Bengkulu,Bawang Putih,2026-11-04,6,27936.89,lightgbm,2026-06-04 23:06:12
+Bengkulu,Cabai Merah,2026-06-04,1,49330.14,lightgbm,2026-06-04 23:06:13
+Bengkulu,Cabai Merah,2026-08-04,3,49704.93,lightgbm,2026-06-04 23:06:13
+Bengkulu,Cabai Merah,2026-11-04,6,43504.48,lightgbm,2026-06-04 23:06:13
+Bengkulu,Cabai Rawit,2026-06-04,1,53010.14,lightgbm,2026-06-04 23:06:13
+Bengkulu,Cabai Rawit,2026-08-04,3,50140.26,lightgbm,2026-06-04 23:06:13
+Bengkulu,Cabai Rawit,2026-11-04,6,26033.43,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Merah,2026-06-04,1,28275.14,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Merah,2026-08-04,3,22010.77,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Merah,2026-11-04,6,15068.51,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Putih,2026-06-04,1,27083.56,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Putih,2026-08-04,3,32864.73,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Bawang Putih,2026-11-04,6,27807.34,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Merah,2026-06-04,1,52590.59,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Merah,2026-08-04,3,43403.38,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Merah,2026-11-04,6,48683.63,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Rawit,2026-06-04,1,26449.54,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Rawit,2026-08-04,3,15312.87,lightgbm,2026-06-04 23:06:13
+DI Yogyakarta,Cabai Rawit,2026-11-04,6,13181.35,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Merah,2026-06-04,1,36920.34,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Merah,2026-08-04,3,26069.48,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Merah,2026-11-04,6,21421.79,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Putih,2026-06-04,1,36339.33,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Putih,2026-08-04,3,35363.65,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Bawang Putih,2026-11-04,6,31153.68,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Merah,2026-06-04,1,58754.33,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Merah,2026-08-04,3,54429.27,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Merah,2026-11-04,6,46725.43,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Rawit,2026-06-04,1,44137.1,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Rawit,2026-08-04,3,52873.47,lightgbm,2026-06-04 23:06:13
+DKI Jakarta,Cabai Rawit,2026-11-04,6,44564.21,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Merah,2026-06-04,1,33693.99,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Merah,2026-08-04,3,24495.33,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Merah,2026-11-04,6,17373.29,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Putih,2026-06-04,1,35841.06,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Putih,2026-08-04,3,34407.44,lightgbm,2026-06-04 23:06:13
+Gorontalo,Bawang Putih,2026-11-04,6,35150.85,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Merah,2026-06-04,1,31556.42,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Merah,2026-08-04,3,30669.94,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Merah,2026-11-04,6,12179.23,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Rawit,2026-06-04,1,26183.64,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Rawit,2026-08-04,3,16313.79,lightgbm,2026-06-04 23:06:13
+Gorontalo,Cabai Rawit,2026-11-04,6,20683.67,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Merah,2026-06-04,1,25385.39,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Merah,2026-08-04,3,35705.31,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Merah,2026-11-04,6,34555.65,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Putih,2026-06-04,1,21575.51,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Putih,2026-08-04,3,31031.68,lightgbm,2026-06-04 23:06:13
+Jambi,Bawang Putih,2026-11-04,6,24162.34,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Merah,2026-06-04,1,70496.13,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Merah,2026-08-04,3,56391.44,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Merah,2026-11-04,6,35461.08,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Rawit,2026-06-04,1,58217.15,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Rawit,2026-08-04,3,41291.11,lightgbm,2026-06-04 23:06:13
+Jambi,Cabai Rawit,2026-11-04,6,54135.4,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Merah,2026-06-04,1,36707.25,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Merah,2026-08-04,3,24849.33,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Merah,2026-11-04,6,19345.7,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Putih,2026-06-04,1,32859.81,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Putih,2026-08-04,3,36048.88,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Bawang Putih,2026-11-04,6,33774.47,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Merah,2026-06-04,1,52600.99,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Merah,2026-08-04,3,50491.0,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Merah,2026-11-04,6,32903.15,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Rawit,2026-06-04,1,38368.54,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Rawit,2026-08-04,3,33886.74,lightgbm,2026-06-04 23:06:13
+Jawa Barat,Cabai Rawit,2026-11-04,6,18488.69,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Merah,2026-06-04,1,34033.2,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Merah,2026-08-04,3,23473.32,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Merah,2026-11-04,6,18180.08,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Putih,2026-06-04,1,34046.36,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Putih,2026-08-04,3,38041.6,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Bawang Putih,2026-11-04,6,33927.54,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Merah,2026-06-04,1,53559.77,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Merah,2026-08-04,3,56613.12,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Merah,2026-11-04,6,46892.05,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Rawit,2026-06-04,1,47533.89,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Rawit,2026-08-04,3,49487.75,lightgbm,2026-06-04 23:06:13
+Jawa Tengah,Cabai Rawit,2026-11-04,6,42445.71,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Merah,2026-06-04,1,31784.2,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Merah,2026-08-04,3,21970.34,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Merah,2026-11-04,6,15386.94,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Putih,2026-06-04,1,31252.39,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Putih,2026-08-04,3,37886.32,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Bawang Putih,2026-11-04,6,30312.83,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Merah,2026-06-04,1,48582.26,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Merah,2026-08-04,3,40090.75,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Merah,2026-11-04,6,23010.94,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Rawit,2026-06-04,1,35860.58,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Rawit,2026-08-04,3,28946.13,lightgbm,2026-06-04 23:06:13
+Jawa Timur,Cabai Rawit,2026-11-04,6,14127.76,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Merah,2026-06-04,1,40056.32,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Merah,2026-08-04,3,24511.38,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Merah,2026-11-04,6,15943.86,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Putih,2026-06-04,1,29129.31,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Putih,2026-08-04,3,25892.68,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Bawang Putih,2026-11-04,6,29756.69,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Merah,2026-06-04,1,34813.87,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Merah,2026-08-04,3,22402.25,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Merah,2026-11-04,6,30285.27,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Rawit,2026-06-04,1,34453.14,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Rawit,2026-08-04,3,26867.86,lightgbm,2026-06-04 23:06:13
+Kalimantan Barat,Cabai Rawit,2026-11-04,6,29160.7,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Merah,2026-06-04,1,35730.42,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Merah,2026-08-04,3,32417.75,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Merah,2026-11-04,6,23949.7,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Putih,2026-06-04,1,33674.36,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Putih,2026-08-04,3,34618.21,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Bawang Putih,2026-11-04,6,31625.33,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Merah,2026-06-04,1,28219.7,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Merah,2026-08-04,3,26212.87,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Merah,2026-11-04,6,27417.24,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Rawit,2026-06-04,1,39335.81,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Rawit,2026-08-04,3,35089.8,lightgbm,2026-06-04 23:06:13
+Kalimantan Selatan,Cabai Rawit,2026-11-04,6,22418.28,lightgbm,2026-06-04 23:06:13
+Kalimantan Tengah,Bawang Merah,2026-06-04,1,21537.78,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Bawang Merah,2026-08-04,3,13042.3,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Bawang Merah,2026-11-04,6,12372.14,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Bawang Putih,2026-06-04,1,24707.22,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Bawang Putih,2026-08-04,3,28384.3,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Bawang Putih,2026-11-04,6,24542.4,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Merah,2026-06-04,1,49907.76,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Merah,2026-08-04,3,38937.0,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Merah,2026-11-04,6,12941.6,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Rawit,2026-06-04,1,29658.33,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Rawit,2026-08-04,3,21594.09,lightgbm,2026-06-04 23:06:14
+Kalimantan Tengah,Cabai Rawit,2026-11-04,6,15628.95,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Merah,2026-06-04,1,33913.43,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Merah,2026-08-04,3,34952.33,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Merah,2026-11-04,6,23654.86,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Putih,2026-06-04,1,31062.24,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Putih,2026-08-04,3,35788.81,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Bawang Putih,2026-11-04,6,31008.51,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Merah,2026-06-04,1,45931.9,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Merah,2026-08-04,3,57286.43,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Merah,2026-11-04,6,36429.08,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Rawit,2026-06-04,1,54751.47,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Rawit,2026-08-04,3,42396.54,lightgbm,2026-06-04 23:06:14
+Kalimantan Timur,Cabai Rawit,2026-11-04,6,48856.21,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Merah,2026-06-04,1,36337.6,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Merah,2026-08-04,3,34277.08,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Merah,2026-11-04,6,33996.1,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Putih,2026-06-04,1,37020.42,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Putih,2026-08-04,3,41017.64,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Bawang Putih,2026-11-04,6,37918.68,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Merah,2026-06-04,1,46296.37,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Merah,2026-08-04,3,40403.7,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Merah,2026-11-04,6,50300.48,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Rawit,2026-06-04,1,58559.38,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Rawit,2026-08-04,3,76886.52,lightgbm,2026-06-04 23:06:14
+Kalimantan Utara,Cabai Rawit,2026-11-04,6,72862.89,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Merah,2026-06-04,1,34685.79,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Merah,2026-08-04,3,24783.67,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Merah,2026-11-04,6,21354.26,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Putih,2026-06-04,1,34621.95,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Putih,2026-08-04,3,36926.97,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Bawang Putih,2026-11-04,6,29912.53,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Merah,2026-06-04,1,56426.49,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Merah,2026-08-04,3,46776.63,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Merah,2026-11-04,6,26609.94,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Rawit,2026-06-04,1,38745.23,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Rawit,2026-08-04,3,46063.26,lightgbm,2026-06-04 23:06:14
+Kepulauan Bangka Belitung,Cabai Rawit,2026-11-04,6,46262.41,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Merah,2026-06-04,1,27935.96,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Merah,2026-08-04,3,22673.86,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Merah,2026-11-04,6,19046.15,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Putih,2026-06-04,1,28813.02,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Putih,2026-08-04,3,31918.68,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Bawang Putih,2026-11-04,6,31739.75,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Merah,2026-06-04,1,60475.78,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Merah,2026-08-04,3,54199.11,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Merah,2026-11-04,6,44608.05,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Rawit,2026-06-04,1,34904.58,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Rawit,2026-08-04,3,22109.47,lightgbm,2026-06-04 23:06:14
+Kepulauan Riau,Cabai Rawit,2026-11-04,6,32316.51,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Merah,2026-06-04,1,30458.47,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Merah,2026-08-04,3,21769.72,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Merah,2026-11-04,6,15906.94,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Putih,2026-06-04,1,32821.29,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Putih,2026-08-04,3,27233.17,lightgbm,2026-06-04 23:06:14
+Lampung,Bawang Putih,2026-11-04,6,31019.84,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Merah,2026-06-04,1,52141.6,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Merah,2026-08-04,3,37080.22,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Merah,2026-11-04,6,16335.48,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Rawit,2026-06-04,1,50020.22,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Rawit,2026-08-04,3,24823.28,lightgbm,2026-06-04 23:06:14
+Lampung,Cabai Rawit,2026-11-04,6,23317.61,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Merah,2026-07-04,1,38460.68,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Merah,2026-09-04,3,32446.3,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Merah,2026-12-04,6,27786.95,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Putih,2026-07-04,1,29779.57,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Putih,2026-09-04,3,37576.66,lightgbm,2026-06-04 23:06:14
+Maluku,Bawang Putih,2026-12-04,6,32776.79,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Merah,2026-07-04,1,72343.9,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Merah,2026-09-04,3,62503.73,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Merah,2026-12-04,6,35001.32,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Rawit,2026-07-04,1,81308.3,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Rawit,2026-09-04,3,78409.48,lightgbm,2026-06-04 23:06:14
+Maluku,Cabai Rawit,2026-12-04,6,44537.69,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Merah,2026-07-04,1,51814.9,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Merah,2026-09-04,3,40437.58,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Merah,2026-12-04,6,35783.99,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Putih,2026-07-04,1,53034.18,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Putih,2026-09-04,3,48315.02,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Bawang Putih,2026-12-04,6,47259.77,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Merah,2026-07-04,1,49312.95,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Merah,2026-09-04,3,38288.3,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Merah,2026-12-04,6,46567.61,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Rawit,2026-07-04,1,79100.21,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Rawit,2026-09-04,3,79100.21,lightgbm,2026-06-04 23:06:14
+Maluku Utara,Cabai Rawit,2026-12-04,6,79100.21,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Merah,2026-06-04,1,26905.0,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Merah,2026-08-04,3,13976.07,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Merah,2026-11-04,6,15056.82,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Putih,2026-06-04,1,24028.03,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Putih,2026-08-04,3,29997.67,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Bawang Putih,2026-11-04,6,24754.33,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Merah,2026-06-04,1,40117.46,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Merah,2026-08-04,3,45514.51,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Merah,2026-11-04,6,17951.96,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Rawit,2026-06-04,1,22583.68,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Rawit,2026-08-04,3,19213.45,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Barat,Cabai Rawit,2026-11-04,6,9060.89,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Merah,2026-06-04,1,32315.28,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Merah,2026-08-04,3,24429.08,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Merah,2026-11-04,6,15823.11,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Putih,2026-06-04,1,34931.21,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Putih,2026-08-04,3,36860.86,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Bawang Putih,2026-11-04,6,33582.14,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Merah,2026-06-04,1,48592.91,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Merah,2026-08-04,3,56445.32,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Merah,2026-11-04,6,44660.75,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Rawit,2026-06-04,1,48300.49,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Rawit,2026-08-04,3,38677.4,lightgbm,2026-06-04 23:06:14
+Nusa Tenggara Timur,Cabai Rawit,2026-11-04,6,30656.56,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Merah,2026-07-04,1,43638.59,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Merah,2026-09-04,3,33801.61,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Merah,2026-12-04,6,27972.78,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Putih,2026-07-04,1,32430.49,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Putih,2026-09-04,3,38884.38,lightgbm,2026-06-04 23:06:14
+Papua,Bawang Putih,2026-12-04,6,34247.88,lightgbm,2026-06-04 23:06:14
+Papua,Cabai Merah,2026-07-04,1,41836.69,lightgbm,2026-06-04 23:06:14
+Papua,Cabai Merah,2026-09-04,3,47176.9,lightgbm,2026-06-04 23:06:14
+Papua,Cabai Merah,2026-12-04,6,29719.89,lightgbm,2026-06-04 23:06:14
+Papua,Cabai Rawit,2026-07-04,1,40026.29,lightgbm,2026-06-04 23:06:15
+Papua,Cabai Rawit,2026-09-04,3,69162.16,lightgbm,2026-06-04 23:06:15
+Papua,Cabai Rawit,2026-12-04,6,61572.82,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Merah,2026-07-04,1,42500.74,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Merah,2026-09-04,3,32184.41,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Merah,2026-12-04,6,27650.73,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Putih,2026-07-04,1,32286.19,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Putih,2026-09-04,3,35279.39,lightgbm,2026-06-04 23:06:15
+Papua Barat,Bawang Putih,2026-12-04,6,23655.96,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Merah,2026-07-04,1,69837.64,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Merah,2026-09-04,3,28521.23,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Merah,2026-12-04,6,40468.1,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Rawit,2026-07-04,1,90651.92,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Rawit,2026-09-04,3,81773.41,lightgbm,2026-06-04 23:06:15
+Papua Barat,Cabai Rawit,2026-12-04,6,41255.46,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Merah,2026-06-04,1,33986.35,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Merah,2026-08-04,3,27314.44,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Merah,2026-11-04,6,19706.28,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Putih,2026-06-04,1,29479.75,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Putih,2026-08-04,3,34570.83,lightgbm,2026-06-04 23:06:15
+Riau,Bawang Putih,2026-11-04,6,29552.73,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Merah,2026-06-04,1,44519.02,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Merah,2026-08-04,3,66454.4,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Merah,2026-11-04,6,42040.69,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Rawit,2026-06-04,1,23569.26,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Rawit,2026-08-04,3,24741.67,lightgbm,2026-06-04 23:06:15
+Riau,Cabai Rawit,2026-11-04,6,25509.49,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Merah,2026-06-04,1,27247.98,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Merah,2026-08-04,3,20803.91,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Merah,2026-11-04,6,15342.05,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Putih,2026-06-04,1,25629.18,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Putih,2026-08-04,3,29580.79,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Bawang Putih,2026-11-04,6,29887.73,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Merah,2026-06-04,1,18253.46,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Merah,2026-08-04,3,16296.3,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Merah,2026-11-04,6,19216.16,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Rawit,2026-06-04,1,30432.03,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Rawit,2026-08-04,3,31276.2,lightgbm,2026-06-04 23:06:15
+Sulawesi Barat,Cabai Rawit,2026-11-04,6,54268.44,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Merah,2026-07-04,1,38315.77,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Merah,2026-09-04,3,24569.74,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Merah,2026-12-04,6,20841.77,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Putih,2026-07-04,1,24511.76,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Putih,2026-09-04,3,28098.26,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Bawang Putih,2026-12-04,6,32622.58,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Merah,2026-07-04,1,46145.81,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Merah,2026-09-04,3,25224.95,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Merah,2026-12-04,6,27263.5,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Rawit,2026-07-04,1,57798.91,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Rawit,2026-09-04,3,36017.82,lightgbm,2026-06-04 23:06:15
+Sulawesi Selatan,Cabai Rawit,2026-12-04,6,26352.27,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Merah,2026-06-04,1,40287.46,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Merah,2026-08-04,3,35137.18,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Merah,2026-11-04,6,25363.46,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Putih,2026-06-04,1,38424.45,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Putih,2026-08-04,3,37849.58,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Bawang Putih,2026-11-04,6,36941.62,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Merah,2026-06-04,1,32884.91,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Merah,2026-08-04,3,38512.52,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Merah,2026-11-04,6,45048.84,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Rawit,2026-06-04,1,33901.22,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Rawit,2026-08-04,3,32590.81,lightgbm,2026-06-04 23:06:15
+Sulawesi Tengah,Cabai Rawit,2026-11-04,6,42352.99,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Merah,2026-07-04,1,47802.37,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Merah,2026-09-04,3,32589.58,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Merah,2026-12-04,6,24364.97,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Putih,2026-07-04,1,33803.3,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Putih,2026-09-04,3,40184.32,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Bawang Putih,2026-12-04,6,34334.77,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Merah,2026-07-04,1,44425.55,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Merah,2026-09-04,3,29187.46,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Merah,2026-12-04,6,25694.72,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Rawit,2026-07-04,1,52402.91,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Rawit,2026-09-04,3,36187.22,lightgbm,2026-06-04 23:06:15
+Sulawesi Tenggara,Cabai Rawit,2026-12-04,6,57428.51,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Merah,2026-06-04,1,33365.21,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Merah,2026-08-04,3,22621.93,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Merah,2026-11-04,6,24972.74,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Putih,2026-06-04,1,32565.41,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Putih,2026-08-04,3,38629.53,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Bawang Putih,2026-11-04,6,34020.46,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Merah,2026-06-04,1,32964.94,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Merah,2026-08-04,3,45789.77,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Merah,2026-11-04,6,21494.62,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Rawit,2026-06-04,1,21986.28,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Rawit,2026-08-04,3,34606.41,lightgbm,2026-06-04 23:06:15
+Sulawesi Utara,Cabai Rawit,2026-11-04,6,61890.99,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Merah,2026-06-04,1,29390.92,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Merah,2026-08-04,3,18082.69,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Merah,2026-11-04,6,16063.79,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Putih,2026-06-04,1,27110.58,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Putih,2026-08-04,3,30649.75,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Bawang Putih,2026-11-04,6,26307.22,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Merah,2026-06-04,1,47043.46,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Merah,2026-08-04,3,48767.02,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Merah,2026-11-04,6,28965.69,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Rawit,2026-06-04,1,22037.06,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Rawit,2026-08-04,3,24556.75,lightgbm,2026-06-04 23:06:15
+Sumatera Barat,Cabai Rawit,2026-11-04,6,40436.2,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Merah,2026-06-04,1,30410.01,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Merah,2026-08-04,3,29191.78,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Merah,2026-11-04,6,17837.37,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Putih,2026-06-04,1,30414.41,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Putih,2026-08-04,3,30004.07,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Bawang Putih,2026-11-04,6,26781.58,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Merah,2026-06-04,1,44431.85,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Merah,2026-08-04,3,60292.93,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Merah,2026-11-04,6,24729.95,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Rawit,2026-06-04,1,49021.03,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Rawit,2026-08-04,3,44744.36,lightgbm,2026-06-04 23:06:15
+Sumatera Selatan,Cabai Rawit,2026-11-04,6,26606.88,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Merah,2026-06-04,1,36216.98,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Merah,2026-08-04,3,30695.78,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Merah,2026-11-04,6,20546.19,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Putih,2026-06-04,1,28980.83,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Putih,2026-08-04,3,32725.09,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Bawang Putih,2026-11-04,6,27677.28,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Merah,2026-06-04,1,39680.3,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Merah,2026-08-04,3,59499.11,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Merah,2026-11-04,6,32056.82,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Rawit,2026-06-04,1,22241.42,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Rawit,2026-08-04,3,36502.52,lightgbm,2026-06-04 23:06:15
+Sumatera Utara,Cabai Rawit,2026-11-04,6,44199.3,lightgbm,2026-06-04 23:06:15

@@ -1,0 +1,17 @@
+/* ===== TaniLink - Animations ===== */
+.fade-in { animation: fadeInAnim .5s ease; }
+@keyframes fadeInAnim { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.slide-up { animation: slideUpAnim .3s ease; }
+@keyframes slideUpAnim { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+.tap-active { transition: transform .1s ease; }
+.tap-active:active { transform: scale(.96); }
+.card-interactive { transition: all .12s ease; cursor: pointer; }
+.card-interactive:active { transform: scale(.98); background: var(--bg); }
+
+.stagger-in { animation: fadeInAnim .4s ease backwards; }
+.stagger-1 { animation-delay: .05s; }
+.stagger-2 { animation-delay: .1s; }
+.stagger-3 { animation-delay: .15s; }
+.stagger-4 { animation-delay: .2s; }
+.stagger-5 { animation-delay: .25s; }

@@ -1,0 +1,32 @@
+/* ===== TaniLink (Raja) - Global Reset & Base ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  overflow-x: hidden;
+  font-size: 13px;
+}
+
+body.nav-open { overflow: hidden; }
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 2px; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+
+.flex { display: flex; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.grid { display: grid; gap: 16px; }
+.text-center { text-align: center; }
+
+.section-title { font-size: 20px; font-weight: 800; margin-bottom: 4px; }
+.section-sub { color: var(--text-muted); font-size: 13px; margin-bottom: 24px; }

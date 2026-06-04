@@ -1,0 +1,1 @@
+export default function NotifikasiBuyer() { return <div className="page-content"><div className="card"><div className="card-header"><h3>Notifikasi</h3></div><p style={{color:'var(--text-muted)'}}>Notifikasi buyer akan terintegrasi.</p></div></div>; }

@@ -1,0 +1,1 @@
+export default function AboutPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Tentang TaniLink</h1><p className="section-sub">Platform agritech berbasis AI yang memberdayakan ekosistem pertanian Indonesia.</p></div>; }

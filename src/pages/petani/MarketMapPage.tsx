@@ -1,0 +1,1 @@
+export default function MarketMapPage() { return <div className="page-content"><div className="card"><div className="card-header"><h3>Market Map</h3></div><p style={{color:'var(--text-muted)'}}>Peta choropleth Indonesia dengan MapLibre GL akan tersedia.</p></div></div>; }

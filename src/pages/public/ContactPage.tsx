@@ -1,0 +1,1 @@
+export default function ContactPage() { return <div className="container" style={{ padding: '80px 20px' }}><h1 className="section-title">Kontak</h1><p className="section-sub">Hubungi kami di support@tanilink.id</p></div>; }
